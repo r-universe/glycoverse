@@ -13,7 +13,7 @@
 [submodule "glycoverse"]
 	path = glycoverse
 	url = https://github.com/glycoverse/glycoverse
-	branch = v0.3.4
+	branch = v0.3.5
 [submodule "glydb"]
 	path = glydb
 	url = https://github.com/glycoverse/glydb
@@ -65,7 +65,7 @@
 [submodule "glysmith"]
 	path = glysmith
 	url = https://github.com/glycoverse/glysmith
-	branch = v0.14.0
+	branch = v0.15.1
 [submodule "glystats"]
 	path = glystats
 	url = https://github.com/glycoverse/glystats
