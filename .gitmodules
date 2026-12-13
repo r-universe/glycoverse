@@ -73,4 +73,4 @@
 [submodule "glyvis"]
 	path = glyvis
 	url = https://github.com/glycoverse/glyvis
-	branch = v0.10.0
+	branch = v0.11.0
